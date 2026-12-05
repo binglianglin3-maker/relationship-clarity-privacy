@@ -1,4 +1,6 @@
-# Privacy Policy / 隐私政策
+---
+title: Privacy Policy
+---# Privacy Policy / 隐私政策
 ## Relationship Clarity Coach｜关系体检师
 
 **Last updated / 最后更新：5 December 2026**
